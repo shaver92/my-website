@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>shaver | Java 开发工程师 · AI 编程与 Agent 开发</title>
+    <meta
+      name="description"
+      content="shaver 的个人品牌站，聚焦 Java 工程实践、AI 编程与 Agent 开发项目。"
+    />
+    <script>
+      (() => {
+        try {
+          const theme = localStorage.getItem('theme')
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark')
+          } else if (theme === 'light') {
+            document.documentElement.classList.remove('dark')
+          }
+        } catch {
+          // ignore storage access errors
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
